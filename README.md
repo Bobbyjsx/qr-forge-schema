@@ -85,7 +85,7 @@ Verify that the database state is correct in your local Supabase Studio.
 Commit both the modified schema definition under `supabase/schemas/` and the generated migration file under `supabase/migrations/`:
 
 ```bash
-git add supabase/schemas/ supabase/migrations/
+git add supabase/schemas/supabase/migrations/
 git commit -m "schema: add new feature table and relations"
 ```
 
