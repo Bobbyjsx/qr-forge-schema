@@ -2,7 +2,7 @@
 # https://supabase.com/docs/guides/local-development/cli/config
 # A string used to distinguish different Supabase projects on the same host. Defaults to the
 # working directory name when running `supabase init`.
-project_id = "qr-forge-2"
+project_id = "qr-forge-schema"
 
 [api]
 enabled = true
@@ -61,7 +61,13 @@ max_client_conn = 100
 enabled = true
 # Specifies an ordered list of schema files that describe your database.
 # Supports glob patterns relative to supabase directory: "./schemas/*.sql"
-schema_paths = []
+schema_paths = [
+  "./schemas/01_extensions.sql",
+  "./schemas/02_types.sql",
+  "./schemas/03_tables.sql",
+  "./schemas/04_storage.sql",
+  "./schemas/05_triggers.sql"
+]
 
 [db.seed]
 # If enabled, seeds the database after migrations during a db reset.
